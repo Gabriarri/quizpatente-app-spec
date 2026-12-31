@@ -1,0 +1,1 @@
+# quizpatente-app-spec
